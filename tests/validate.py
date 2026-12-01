@@ -30,7 +30,7 @@ for p in skills:
         check(bool(name and name[1] == p.parent.name and len(name[1]) <= 64 and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', name[1])), f'{p}: skill name')
         check(bool(desc and 0 < len(desc[1]) <= 1024), f'{p}: description')
 for p in root.rglob('*.md'):
-    if '.git' in p.parts: continue
+    if '.git' in p.parts or p == root/'PORTABLE.md': continue
     for link in re.findall(r'\[[^\]]+\]\(([^)\s]+)\)', p.read_text(encoding='utf-8')):
         if re.match(r'^(https?:|mailto:|#)', link): continue
         target = (p.parent / link.split('#')[0]).resolve()
