@@ -2,9 +2,9 @@
   "interface": {
     "capabilities": [],
     "defaultPrompt": [
-      "Audit my application. Test the critical journeys, find and fix bugs within the access I provide, and explain what passed, failed and remains untested.",
-      "Check this AI-built application for authentication, database, payment, integration and security failures. Give me a prioritised fix plan and verified results.",
-      "Assess whether this web, iOS or Android release is ready to launch. Review the evidence, investigate failures and give me a clear release recommendation."
+      "Audit my app, test critical journeys, report defects and distinguish passed, failed and untested checks.",
+      "Review authentication, data access, payments and security using authorized evidence.",
+      "Assess release readiness and explain verified results and remaining risks."
     ],
     "developerName": "JATHAVATH ASHRITH",
     "displayName": "TEST ENGINEER",
@@ -13,7 +13,7 @@
     "category": "Other"
   },
   "name": "test-engineer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Risk-based application testing, security debugging and release delivery for nontechnical startup founders.",
   "author": {
     "name": "JATHAVATH ASHRITH"
