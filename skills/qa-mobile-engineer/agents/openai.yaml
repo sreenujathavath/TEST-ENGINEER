@@ -1,0 +1,6 @@
+interface:
+  display_name: "QA and Mobile Engineer"
+  short_description: "Verify web, API, data, iOS and Android behaviour"
+  default_prompt: "Use $qa-mobile-engineer to test critical journeys across the available web, API, database and mobile environments, reproduce failures and report executed evidence and gaps."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "JATHAVATH ASHRITH"
+  },
+  "description": "Risk-based application testing, security debugging and release delivery for nontechnical startup founders.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "defaultPrompt": [
+          "Audit my application. Test the critical journeys, find and fix bugs within the access I provide, and explain what passed, failed and remains untested.",
+          "Check this AI-built application for authentication, database, payment, integration and security failures. Give me a prioritised fix plan and verified results.",
+          "Assess whether this web, iOS or Android release is ready to launch. Review the evidence, investigate failures and give me a clear release recommendation."
+        ],
+        "developerName": "JATHAVATH ASHRITH",
+        "displayName": "TEST ENGINEER",
+        "longDescription": "A delivery lead, QA and mobile specialist, and security and reliability specialist for testing websites, full-stack applications, iOS, Android and AI-built products. Produces reproducible bugs, tested fixes and evidence-based release recommendations in plain English.",
+        "shortDescription": "Test apps. Find bugs. Ship."
+      }
+    }
+  },
+  "keywords": [
+    "testing",
+    "qa",
+    "security",
+    "mobile",
+    "delivery",
+    "startup"
+  ],
+  "name": "test-engineer",
+  "version": "1.0.0"
+}

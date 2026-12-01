@@ -1,0 +1,6 @@
+interface:
+  display_name: "Security and Reliability Engineer"
+  short_description: "Check access controls, payments and recovery risks"
+  default_prompt: "Use $security-reliability-engineer to inspect my authorised application, verify relevant security and recovery controls, investigate findings and return redacted evidence and release risks."
+policy:
+  allow_implicit_invocation: true
