@@ -39,5 +39,9 @@ for p in root.rglob('*'):
     if not p.is_file() or '.git' in p.parts or p.suffix not in {'.md','.json','.yaml','.yml','.svg'}: continue
     s = p.read_text(encoding='utf-8')
     check(not re.search(r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|\bgh[pousr]_[A-Za-z0-9]{20,}\b|\bsk-[A-Za-z0-9_-]{20,}\b', s), f'{p}: possible credential')
+portable = (root/'PORTABLE.md').read_text(encoding='utf-8')
+for p in sorted((root/'skills').rglob('*.md')):
+    relative = p.relative_to(root).as_posix()
+    check('## Embedded source: ' + relative + '\n\n' + p.read_text(encoding='utf-8') in portable, f'{relative}: portable bundle drift')
 print('\n'.join(errors) if errors else 'PASS: static package checks')
 sys.exit(bool(errors))

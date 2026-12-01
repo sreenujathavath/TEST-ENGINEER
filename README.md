@@ -21,3 +21,7 @@ Run `python3 tests/validate.py` from the repository root. Static checks are not 
 See [contributing](CONTRIBUTING.md), [security](SECURITY.md), [changelog](CHANGELOG.md) and [roadmap](ROADMAP.md).
 
 Public source; reuse licence pending owner decision. No general redistribution permission is asserted.
+
+## Use in other AI tools
+
+See [portable usage](PORTABILITY.md) and the [self-contained instructions](PORTABLE.md). This fallback is not a verified native installation.
